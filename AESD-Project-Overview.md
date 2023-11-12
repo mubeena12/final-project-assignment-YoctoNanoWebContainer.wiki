@@ -1,7 +1,22 @@
 # Implementation of Dockerized Web Server on Yocto Linux Image using Jetson Nano Hardware
 
 # Overview
+
 We would like to explore and implement an integrated solution for creating a hosting a Web Server within a docker container hosted on a customized build of Yocto Linux. This solution would run on the Jetson Nano. Additionally, to illustrate our applications abilities to interface with the Jetson Nano, we would be developing two drivers to obtain sensor information which would be stored within a database stored within the host machine. 
+
+
+Yocto Linux Distributions - Ubuntu 20.04: 
+Configure and customize a yocto Linux image which is supported for Jetson nano hardware platform.
+Customize the Linux build to support the necessary components which are integrated such as Web server, sensor driver, database.
+
+Dockerized Web Server:
+Containerize the web server using Docker on a Yocto Linux Platform. This a lightweight container for easy and compatibility for the deployment.
+Dockerfile must handle all the necessary packages to be install in the image during docker build.
+
+Web Server Implementation:
+Develop and deploy a web sever on a docker container.
+Implementation of basic functionality of host a server to act as a reverse proxy to a Flask Application server for handling static and dynamic http content.
+
 
 ![Block Diagram](https://github.com/mubeena12/final-project-assignment-YoctoNanoWebContainer/blob/main/Block_Diagram.png)
 
