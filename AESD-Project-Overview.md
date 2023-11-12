@@ -3,43 +3,69 @@
 # Overview
 We would like to explore and implement an integrated solution for creating a hosting a Web Server within a docker container hosted on a customized build of Yocto Linux. This solution would run on the Jetson Nano. Additionally, to illustrate our applications abilities to interface with the Jetson Nano, we would be developing two drivers to obtain sensor information which would be stored within a database stored within the host machine. 
 
+![Block Diagram](https://github.com/mubeena12/final-project-assignment-YoctoNanoWebContainer/blob/main/Block_Diagram.png)
 
 
 # Target Build System
-TBD: Mention whether you plan to use buildroot or Yocto.
+For this project, our target build system will be yocto linux.
 
 # Hardware Platform
-TBD: Mention hardware platform you plan to use.  Include additional detail about how you plan to support with your build platform, including links to relevant documentation, if not in the list of currently [Supported Hardware](https://github.com/cu-ecen-aeld/aesd-assignments/wiki/Supported-Hardware-Platforms).
+The hardware platform that would be supported for this project is the Jetson Nano. Links to assist us in configuring this include:
+https://github.com/oe4t/tegra-demo-distro/tree/kirkstone-l4t-r32.7.x
+https://docs.yoctoproject.org/
+https://docs.yoctoproject.org/brief-yoctoprojectqs/index.html
 
-TBD: Mention the number and type of boards you would like to borrow from the department for your project or if you plan to source the hardware yourself.
+We would be borrowing 3 Jetson Nano's for the project.
 
 # Open Source Projects Used
-TBD: Mention any open source project content you intend to use with the project, beyond the base platform buildroot/yocto packages already used in assignments.
+
+Metadata layers for Jetson nano : https://github.com/oe4t/tegra-demo-distro/tree/kirkstone-l4t-r32.7.x
+Flask Python Package: https://flask.palletsprojects.com/en/3.0.x/
+PostGresSQL RDBMS : https://www.postgresql.org/
+
 
 # Previously Discussed Content
-TBD: Mention any content covered in previous assignments, lectures, or book sections you plan to use with the project as a basis. For instance, if you plan to use the aesdsocket or aesdchar componets either partially or completely.
+
+We would be using the following material which was previously covered:
+
+- Yocto lectures and code related to Assignment 6
+- Socket Server Programming and related functionality from Assignments 3,4,5. Modification of aesdsocket would be necessary to handle http requests
+- Modification of aesdchar driver code from Assignment 8/9 to interface with Sensors.
+- Modification of some of the build scripts provided for Yocto for the assignments
 
 # New Content
 TBD: Mention the new content you plan to cover with your assignment, separating between items we've discussed in class already but not included in previous assignments and items we have not yet discussed in class.
 
+The new content we plan to cover include:
+- Docker Image building and container deployment
+- Python Web Application development
+- Driver interaction to I2C module.
+- PostGres DB setup and installation and api calls to it.
+- External Unit testing of the sensors being utilized
+
+One more sensor/driver is yet to be decided upon.
+
 # Shared Material
-TBD: Detail any portion of the project leveraged from other coursework or using [components from previous semesters](https://github.com/cu-ecen-5013/buildroot-assignments-base/wiki) by yourself or others.
+
+N/A
 
 # Source Code Organization
-TBD: Modify the content below:
 
-Buildroot or Yocto Repository will be hosted at [TBD]
+Buildroot or Yocto Repository will be hosted at : https://github.com/mubeena12/final-project-assignment-YoctoNanoWebContainer
 
-ApplicationX code will be hosted in in a repository at [TBD]
-
-We request X additional repositories for application Y and Z.
+Web/Application Server code would be hosted at : https://github.com/cu-ecen-aeld/final-project-Silex93
+Docker Build Code would be hosted at : https://github.com/cu-ecen-aeld/final-project-mubeena12
+DHT_Temp Sensor Driver Code : https://github.com/cu-ecen-aeld/final-project-Silex93
 
 # Group Overview
-TBD: Fill in this section for group projects, delete it for individual projects
+
 
 ## Team project members:
 
-TBD: list members.  List high level role in the project for each member
+Daniel Mendez - Network Engineer
+Mubeena Udyavar Kazi - DevOps Engineer
+Saurav Negi - Platform Engineer
+
 
 # Schedule Page
-TBD: Include link to shared schedule wiki page below.
+https://github.com/users/mubeena12/projects/1
