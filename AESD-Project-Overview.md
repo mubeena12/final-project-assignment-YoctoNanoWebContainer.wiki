@@ -34,7 +34,6 @@ We would be using the following material which was previously covered:
 - Modification of some of the build scripts provided for Yocto for the assignments
 
 # New Content
-TBD: Mention the new content you plan to cover with your assignment, separating between items we've discussed in class already but not included in previous assignments and items we have not yet discussed in class.
 
 The new content we plan to cover include:
 - Docker Image building and container deployment
