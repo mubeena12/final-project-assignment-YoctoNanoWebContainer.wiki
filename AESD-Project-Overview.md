@@ -1,4 +1,4 @@
-# Implementation of Dockerized Web Server on Yocto Linux Image using Jetson Nano Hardware
+# Sensor Data Monitoring via a Dockerized Web Application
 
 # Overview
 
