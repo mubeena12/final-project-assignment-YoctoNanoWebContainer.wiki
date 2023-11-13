@@ -9,12 +9,12 @@ Yocto Linux Distributions - Ubuntu 20.04:
 Configure and customize a yocto Linux image which is supported for Jetson nano hardware platform.
 Customize the Linux build to support the necessary components which are integrated such as Web server, sensor driver, database.
 
-Dockerized Web Server:
+Dockerized Container:
 Containerize the web server using Docker on a Yocto Linux Platform. This a lightweight container for easy and compatibility for the deployment.
 Dockerfile must handle all the necessary packages to be install in the image during docker build.
 
 Web Server Implementation:
-Develop and deploy a web sever on a docker container.
+Develop and deploy a web sever and application server on a docker container.
 Implementation of basic functionality of host a server to act as a reverse proxy to a Flask Application server for handling static and dynamic http content.
 
 
@@ -53,11 +53,12 @@ We would be using the following material which was previously covered:
 The new content we plan to cover include:
 - Docker Image building and container deployment
 - Python Web Application development
-- Driver interaction to I2C module.
+- I2C Driver development
 - PostGres DB setup and installation and api calls to it.
 - External Unit testing of the sensors being utilized
+- GPIO driver development
 
-One more sensor/driver is yet to be decided upon.
+
 
 # Shared Material
 
@@ -69,7 +70,8 @@ Buildroot or Yocto Repository will be hosted at : https://github.com/mubeena12/f
 
 Web/Application Server code would be hosted at : https://github.com/cu-ecen-aeld/final-project-Silex93
 Docker Build Code would be hosted at : https://github.com/cu-ecen-aeld/final-project-mubeena12
-DHT_Temp Sensor Driver Code : https://github.com/cu-ecen-aeld/final-project-Silex93
+DHT Temp Sensor Driver Code : https://github.com/cu-ecen-aeld/final-project-Silex93
+RGB Driver Code : https://github.com/cu-ecen-aeld/final-project-sane5805
 
 # Group Overview
 
