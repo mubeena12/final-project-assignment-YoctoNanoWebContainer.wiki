@@ -70,7 +70,7 @@ Buildroot or Yocto Repository will be hosted at : https://github.com/mubeena12/f
 
 Web/Application Server code would be hosted at : https://github.com/cu-ecen-aeld/final-project-Silex93
 Docker Build Code would be hosted at : https://github.com/cu-ecen-aeld/final-project-mubeena12
-DHT Temp Sensor Driver Code : https://github.com/cu-ecen-aeld/final-project-Silex93
+MPl3115a2 Sensor Driver Code : https://github.com/cu-ecen-aeld/final-project-Silex93
 RGB Driver Code : https://github.com/cu-ecen-aeld/final-project-sane5805
 
 # Group Overview
