@@ -3,7 +3,7 @@
 This page provide's an overview of Daniel Mendez's contribution to the AESD Final Project "**Sensor Data Monitoring via a Dockerized Web Application**"
 
 # Video Outline
-See <TODO: insert link to video>
+https://drive.google.com/file/d/1kItK3TgJMZYYkjfByUQrL2ChvDYjujuT/view?usp=drive_link
 
 The video demonstrates:
 - Loading the mpl3115a2 driver
