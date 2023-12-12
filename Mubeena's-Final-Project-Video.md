@@ -2,7 +2,7 @@
 This page provides an overview of Mubeena Udyavar Kazi's contribution to the AESD final project
 
 # Video Outline
-Project video link: <>
+Project video link: [Demo Video](https://drive.google.com/file/d/13OfxFsPMBTjlgNyFlEECMd8ZwKlj4iLc/view?usp=sharing)
 
 The video demonstrates:
 * Overview of the "Sensor Data Monitoring via a Dockerized Web Application" project
