@@ -85,3 +85,9 @@ Saurav Negi - Platform Engineer
 
 # Schedule Page
 https://github.com/users/mubeena12/projects/1
+
+
+#Student Video Demos
+
+Daniel Mendez : https://github.com/mubeena12/final-project-assignment-YoctoNanoWebContainer/wiki/Daniel-Mendez-Final-Project-Video
+Mubeena Udyavar Kazi :https://github.com/mubeena12/final-project-assignment-YoctoNanoWebContainer/wiki/Mubeena's-Final-Project-Video
