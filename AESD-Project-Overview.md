@@ -68,10 +68,11 @@ N/A
 
 Buildroot or Yocto Repository will be hosted at : https://github.com/mubeena12/final-project-assignment-YoctoNanoWebContainer
 
-Web/Application Server code would be hosted at : https://github.com/cu-ecen-aeld/final-project-Silex93
+Web/Application Server code would be hosted at : https://github.com/cu-ecen-aeld/final-project-Silex93/tree/main/webserver
 Docker Build Code would be hosted at : https://github.com/cu-ecen-aeld/final-project-mubeena12
-MPl3115a2 Sensor Driver Code : https://github.com/cu-ecen-aeld/final-project-Silex93
+MPl3115a2 Sensor Driver Code : https://github.com/cu-ecen-aeld/final-project-Silex93/tree/main/mpl3115a2_driver
 RGB Driver Code : https://github.com/cu-ecen-aeld/final-project-sane5805
+Flask Web App code: https://github.com/Silex93/SensorMonitoringWebApp
 
 # Group Overview
 
