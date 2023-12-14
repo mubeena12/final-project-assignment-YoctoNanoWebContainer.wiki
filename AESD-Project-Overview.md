@@ -1,8 +1,8 @@
-# Sensor Data Monitoring via a Dockerized Web Application
+# Sensor Data Monitoring via a Dockerized Web Application 
 
 # Overview
 
-We would like to explore and implement an integrated solution for creating a hosting a Web Server within a docker container hosted on a customized build of Yocto Linux. This solution would run on the Jetson Nano. Additionally, to illustrate our applications abilities to interface with the Jetson Nano, we would be developing two drivers to obtain sensor information which would be stored within a database stored within the host machine. 
+We would like to explore and implement an integrated solution for creating a hosting a Web Server within a docker container hosted on a customized build of Yocto Linux. This solution would run on the Jetson Nano. Additionally, to illustrate our applications abilities to interface with the Jetson Nano 2gb, we would be developing one driver to obtain sensor information from a mpl3115a2sensor which would be stored within a PostGresql database stored within the target machine. 
 
 
 Yocto Linux Distributions - Ubuntu 20.04: 
@@ -18,7 +18,8 @@ Develop and deploy a web sever and application server on a docker container.
 Implementation of basic functionality of host a server to act as a reverse proxy to a Flask Application server for handling static and dynamic http content.
 
 
-![Block Diagram](https://github.com/mubeena12/final-project-assignment-YoctoNanoWebContainer/blob/main/Block_Diagram.png)
+
+![Block Diagram](https://github.com/mubeena12/final-project-assignment-YoctoNanoWebContainer/assets/13033849/c95105e8-5341-4d23-a1c6-610780cddc6d)
 
 
 # Target Build System
@@ -88,7 +89,7 @@ Saurav Negi - Platform Engineer
 https://github.com/users/mubeena12/projects/1
 
 
-#Student Video Demos
+# Student Video Demos
 
 Daniel Mendez : https://github.com/mubeena12/final-project-assignment-YoctoNanoWebContainer/wiki/Daniel-Mendez-Final-Project-Video
 Mubeena Udyavar Kazi :https://github.com/mubeena12/final-project-assignment-YoctoNanoWebContainer/wiki/Mubeena's-Final-Project-Video
